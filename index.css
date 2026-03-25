@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+#results { margin-top: 20px; }
+#loader { color: blue; font-weight: bold; margin-top: 10px; }
+button { margin-top: 10px; padding: 5px 10px; }
